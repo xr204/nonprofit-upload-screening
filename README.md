@@ -42,3 +42,7 @@ The snippet above stays copy-paste simple. Before you ship, a few **required** s
 **Account & key**
 
 **Nonprofit Upload Screening:** Your key comes from the [Infrai console](https://infrai.cc) (Google/GitHub); one key, one bill, no SDK to install for any of it. Full account & top-up guide: https://docs.infrai.cc.
+
+## Further reading
+
+- [Delete User Uploaded Images in Media Features While Retaining Originals (Reliability)](docs/delete-user-uploaded-images-in-media-features-whi-scw0kf.md)
